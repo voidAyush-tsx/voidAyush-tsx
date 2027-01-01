@@ -1,16 +1,25 @@
-## Hi there 👋
+# ![Ayush Ranjan · @voidAyush-tsx](assets/profile-banner.png)
 
-<!--
-**Ayush007-pro/Ayush007-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software for support workflows, simulate robots, and experiment with machine learning for audio.
 
-Here are some ideas to get you started:
+[Featured projects](#featured-projects) · [All repositories](https://github.com/voidAyush-tsx?tab=repositories) · [GitHub activity](https://github.com/voidAyush-tsx?tab=overview)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+### [TRINETRA](https://github.com/voidAyush-tsx/Trinetra)
+
+A support workflow for restoring course access after a successful payment. The demo follows a learner’s case from filing a request through verification and resolution.
+
+[Read the build notes](https://github.com/voidAyush-tsx/Trinetra/blob/main/docs/BUILD-STATE.md)
+
+### [CAM-BOT](https://github.com/voidAyush-tsx/CAM-BOT)
+
+A ROS 2 and RViz simulation of a carrier-assisted robot moving a workpiece through a five-station CNC tending workflow.
+
+[Explore the simulation trials](https://github.com/voidAyush-tsx/CAM-BOT/tree/main/experiments/machine_tending)
+
+### [Environmental Sound Recognition](https://github.com/voidAyush-tsx/EnvironmentalSoundRecognition)
+
+A PyTorch project that compares fine-tuning strategies for classifying short clips across ten UrbanSound8K sound classes.
+
+[Open the evaluation notebook](https://github.com/voidAyush-tsx/EnvironmentalSoundRecognition/blob/main/notebooks/02_Model_Evaluation.ipynb)
