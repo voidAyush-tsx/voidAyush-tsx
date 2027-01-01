@@ -4,6 +4,8 @@ I build software for support workflows, simulate robots, and experiment with mac
 
 [Featured projects](#featured-projects) · [All repositories](https://github.com/voidAyush-tsx?tab=repositories) · [GitHub activity](https://github.com/voidAyush-tsx?tab=overview)
 
+![A right-facing ASCII samurai performs an overhead cut, a rising slash, and a forward thrust under the moon.](assets/samurai.gif)
+
 ## Featured projects
 
 ### [TRINETRA](https://github.com/voidAyush-tsx/Trinetra)
